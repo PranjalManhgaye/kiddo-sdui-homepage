@@ -1,0 +1,2306 @@
+{
+  "version": "1.0.0",
+  "theme": {
+    "primary": "#0C831F",
+    "secondary": "#1A1A1A",
+    "background": "#F7F8FA",
+    "surface": "#FFFFFF",
+    "text": "#1A1A1A",
+    "accent": "#FFC107"
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "BANNER_HERO",
+      "data": {
+        "imageUrl": "https://images.pexels.com/photos/360008/pexels-photo-360008.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop",
+        "title": "Kids Essentials",
+        "subtitle": "Delivered in 10 minutes",
+        "action": {
+          "type": "DEEP_LINK",
+          "payload": {
+            "url": "/category/essentials"
+          }
+        }
+      }
+    },
+    {
+      "id": "grid-1",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Top Picks for Toddlers",
+        "products": [
+          {
+            "id": "prod-0",
+            "name": "Organic Baby Cereal",
+            "price": 49,
+            "mrp": 99,
+            "imageUrl": "https://images.pexels.com/photos/3997939/pexels-photo-3997939.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "8 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-0"
+              }
+            }
+          },
+          {
+            "id": "prod-1",
+            "name": "Soft Cotton Onesie",
+            "price": 74,
+            "mrp": 129,
+            "imageUrl": "https://images.pexels.com/photos/8613086/pexels-photo-8613086.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "9 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-1"
+              }
+            }
+          },
+          {
+            "id": "prod-2",
+            "name": "BPA-Free Sipper",
+            "price": 99,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/8068076/pexels-photo-8068076.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "10 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-2"
+              }
+            }
+          },
+          {
+            "id": "prod-3",
+            "name": "Diaper Pack XL",
+            "price": 124,
+            "mrp": 189,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "11 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-3"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Snacks under ₹99",
+        "themeTag": "budget",
+        "items": [
+          {
+            "id": "snack-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-0"
+              }
+            }
+          },
+          {
+            "id": "snack-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-1"
+              }
+            }
+          },
+          {
+            "id": "snack-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-2"
+              }
+            }
+          },
+          {
+            "id": "snack-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-3"
+              }
+            }
+          },
+          {
+            "id": "snack-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-4"
+              }
+            }
+          },
+          {
+            "id": "snack-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-5"
+              }
+            }
+          },
+          {
+            "id": "snack-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-6"
+              }
+            }
+          },
+          {
+            "id": "snack-7",
+            "name": "Color Pencils 24pc",
+            "price": 169,
+            "mrp": 234,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "snack-7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "hero-2",
+      "type": "BANNER_HERO",
+      "data": {
+        "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop",
+        "title": "Baby Care Week",
+        "subtitle": "Up to 40% off",
+        "action": {
+          "type": "DEEP_LINK",
+          "payload": {
+            "url": "/category/baby-care"
+          }
+        }
+      }
+    },
+    {
+      "id": "grid-2",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Bestsellers",
+        "products": [
+          {
+            "id": "prod-4",
+            "name": "Fruit Puree Combo",
+            "price": 149,
+            "mrp": 219,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "12 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-4"
+              }
+            }
+          },
+          {
+            "id": "prod-5",
+            "name": "Plush Teddy Bear",
+            "price": 174,
+            "mrp": 249,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "13 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-5"
+              }
+            }
+          },
+          {
+            "id": "prod-6",
+            "name": "Kids Toothbrush Set",
+            "price": 199,
+            "mrp": 279,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "14 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-6"
+              }
+            }
+          },
+          {
+            "id": "prod-7",
+            "name": "Sunscreen SPF 50",
+            "price": 224,
+            "mrp": 309,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "15 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-2",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Summer Essentials",
+        "themeTag": "summer",
+        "items": [
+          {
+            "id": "summer-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-0"
+              }
+            }
+          },
+          {
+            "id": "summer-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-1"
+              }
+            }
+          },
+          {
+            "id": "summer-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-2"
+              }
+            }
+          },
+          {
+            "id": "summer-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-3"
+              }
+            }
+          },
+          {
+            "id": "summer-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-4"
+              }
+            }
+          },
+          {
+            "id": "summer-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-5"
+              }
+            }
+          },
+          {
+            "id": "summer-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-6"
+              }
+            }
+          },
+          {
+            "id": "summer-7",
+            "name": "Color Pencils 24pc",
+            "price": 169,
+            "mrp": 234,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-7"
+              }
+            }
+          },
+          {
+            "id": "summer-8",
+            "name": "School Backpack",
+            "price": 189,
+            "mrp": 259,
+            "imageUrl": "https://images.pexels.com/photos/8617766/pexels-photo-8617766.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "summer-8"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-3",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Diapers & Wipes",
+        "products": [
+          {
+            "id": "prod-8",
+            "name": "Story Book Bundle",
+            "price": 249,
+            "mrp": 339,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "16 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-8"
+              }
+            }
+          },
+          {
+            "id": "prod-9",
+            "name": "Building Blocks 50pc",
+            "price": 274,
+            "mrp": 369,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "17 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-9"
+              }
+            }
+          },
+          {
+            "id": "prod-10",
+            "name": "Wet Wipes 3-Pack",
+            "price": 299,
+            "mrp": 399,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "18 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-10"
+              }
+            }
+          },
+          {
+            "id": "prod-11",
+            "name": "Baby Shampoo",
+            "price": 324,
+            "mrp": 429,
+            "imageUrl": "https://images.pexels.com/photos/8617766/pexels-photo-8617766.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "19 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-11"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-3",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Toys & Games",
+        "items": [
+          {
+            "id": "toy-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-0"
+              }
+            }
+          },
+          {
+            "id": "toy-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-1"
+              }
+            }
+          },
+          {
+            "id": "toy-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-2"
+              }
+            }
+          },
+          {
+            "id": "toy-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-3"
+              }
+            }
+          },
+          {
+            "id": "toy-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-4"
+              }
+            }
+          },
+          {
+            "id": "toy-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-5"
+              }
+            }
+          },
+          {
+            "id": "toy-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-6"
+              }
+            }
+          },
+          {
+            "id": "toy-7",
+            "name": "Color Pencils 24pc",
+            "price": 169,
+            "mrp": 234,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "toy-7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-4",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Feeding Essentials",
+        "products": [
+          {
+            "id": "prod-12",
+            "name": "Color Pencils 24pc",
+            "price": 349,
+            "mrp": 459,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "20 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-12"
+              }
+            }
+          },
+          {
+            "id": "prod-13",
+            "name": "School Backpack",
+            "price": 374,
+            "mrp": 489,
+            "imageUrl": "https://images.pexels.com/photos/6153354/pexels-photo-6153354.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "21 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-13"
+              }
+            }
+          },
+          {
+            "id": "prod-14",
+            "name": "Lunch Box Steel",
+            "price": 399,
+            "mrp": 519,
+            "imageUrl": "https://images.pexels.com/photos/6209519/pexels-photo-6209519.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "22 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-14"
+              }
+            }
+          },
+          {
+            "id": "prod-15",
+            "name": "Water Bottle 500ml",
+            "price": 424,
+            "mrp": 549,
+            "imageUrl": "https://images.pexels.com/photos/8068076/pexels-photo-8068076.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "8 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-15"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-4",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Organic Picks",
+        "items": [
+          {
+            "id": "organic-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "organic-0"
+              }
+            }
+          },
+          {
+            "id": "organic-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "organic-1"
+              }
+            }
+          },
+          {
+            "id": "organic-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "organic-2"
+              }
+            }
+          },
+          {
+            "id": "organic-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "organic-3"
+              }
+            }
+          },
+          {
+            "id": "organic-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "organic-4"
+              }
+            }
+          },
+          {
+            "id": "organic-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "organic-5"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "hero-3",
+      "type": "BANNER_HERO",
+      "data": {
+        "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop",
+        "title": "School Supplies",
+        "subtitle": "Everything for the new term",
+        "action": {
+          "type": "DEEP_LINK",
+          "payload": {
+            "url": "/category/school"
+          }
+        }
+      }
+    },
+    {
+      "id": "grid-5",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Stationery",
+        "products": [
+          {
+            "id": "prod-16",
+            "name": "Sketch Pen Set",
+            "price": 449,
+            "mrp": 579,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "9 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-16"
+              }
+            }
+          },
+          {
+            "id": "prod-17",
+            "name": "Notebook A4 Pack",
+            "price": 474,
+            "mrp": 609,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "10 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-17"
+              }
+            }
+          },
+          {
+            "id": "prod-18",
+            "name": "Geometry Box",
+            "price": 499,
+            "mrp": 639,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "11 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-18"
+              }
+            }
+          },
+          {
+            "id": "prod-19",
+            "name": "Eraser & Sharpener",
+            "price": 524,
+            "mrp": 669,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "12 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-19"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-5",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Health & Wellness",
+        "items": [
+          {
+            "id": "health-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "health-0"
+              }
+            }
+          },
+          {
+            "id": "health-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "health-1"
+              }
+            }
+          },
+          {
+            "id": "health-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "health-2"
+              }
+            }
+          },
+          {
+            "id": "health-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "health-3"
+              }
+            }
+          },
+          {
+            "id": "health-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "health-4"
+              }
+            }
+          },
+          {
+            "id": "health-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "health-5"
+              }
+            }
+          },
+          {
+            "id": "health-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "health-6"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-6",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Bath & Skin",
+        "products": [
+          {
+            "id": "prod-20",
+            "name": "Snack Bars 6pc",
+            "price": 49,
+            "mrp": 99,
+            "imageUrl": "https://images.pexels.com/photos/264871/pexels-photo-264871.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "13 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-20"
+              }
+            }
+          },
+          {
+            "id": "prod-21",
+            "name": "Dry Fruits Mix",
+            "price": 74,
+            "mrp": 129,
+            "imageUrl": "https://images.pexels.com/photos/1005638/pexels-photo-1005638.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "14 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-21"
+              }
+            }
+          },
+          {
+            "id": "prod-22",
+            "name": "Juice Tetra Pack",
+            "price": 99,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/843452/pexels-photo-843452.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "15 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-22"
+              }
+            }
+          },
+          {
+            "id": "prod-23",
+            "name": "Cookies Assorted",
+            "price": 124,
+            "mrp": 189,
+            "imageUrl": "https://images.pexels.com/photos/5727107/pexels-photo-5727107.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "16 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-23"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-6",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Late Night Cravings",
+        "items": [
+          {
+            "id": "late-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-0"
+              }
+            }
+          },
+          {
+            "id": "late-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-1"
+              }
+            }
+          },
+          {
+            "id": "late-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-2"
+              }
+            }
+          },
+          {
+            "id": "late-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-3"
+              }
+            }
+          },
+          {
+            "id": "late-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-4"
+              }
+            }
+          },
+          {
+            "id": "late-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-5"
+              }
+            }
+          },
+          {
+            "id": "late-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-6"
+              }
+            }
+          },
+          {
+            "id": "late-7",
+            "name": "Color Pencils 24pc",
+            "price": 169,
+            "mrp": 234,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "late-7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-7",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "New Arrivals",
+        "products": [
+          {
+            "id": "prod-24",
+            "name": "Banana Chips",
+            "price": 149,
+            "mrp": 219,
+            "imageUrl": "https://images.pexels.com/photos/2983101/pexels-photo-2983101.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "17 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-24"
+              }
+            }
+          },
+          {
+            "id": "prod-25",
+            "name": "Makhana Roasted",
+            "price": 174,
+            "mrp": 249,
+            "imageUrl": "https://images.pexels.com/photos/1005638/pexels-photo-1005638.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "18 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-25"
+              }
+            }
+          },
+          {
+            "id": "prod-26",
+            "name": "Yogurt Cups",
+            "price": 199,
+            "mrp": 279,
+            "imageUrl": "https://images.pexels.com/photos/4475704/pexels-photo-4475704.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "19 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-26"
+              }
+            }
+          },
+          {
+            "id": "prod-27",
+            "name": "Cheese Slices",
+            "price": 224,
+            "mrp": 309,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "20 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-27"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-7",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Party Supplies",
+        "items": [
+          {
+            "id": "party-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "party-0"
+              }
+            }
+          },
+          {
+            "id": "party-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "party-1"
+              }
+            }
+          },
+          {
+            "id": "party-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "party-2"
+              }
+            }
+          },
+          {
+            "id": "party-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "party-3"
+              }
+            }
+          },
+          {
+            "id": "party-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "party-4"
+              }
+            }
+          },
+          {
+            "id": "party-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "party-5"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-8",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Home Essentials",
+        "products": [
+          {
+            "id": "prod-28",
+            "name": "Formula Milk 400g",
+            "price": 249,
+            "mrp": 339,
+            "imageUrl": "https://images.pexels.com/photos/3997939/pexels-photo-3997939.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "21 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-28"
+              }
+            }
+          },
+          {
+            "id": "prod-29",
+            "name": "Rash Cream",
+            "price": 274,
+            "mrp": 369,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "22 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-29"
+              }
+            }
+          },
+          {
+            "id": "prod-30",
+            "name": "Baby Oil",
+            "price": 299,
+            "mrp": 399,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "8 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-30"
+              }
+            }
+          },
+          {
+            "id": "prod-31",
+            "name": "Nail Clipper Set",
+            "price": 324,
+            "mrp": 429,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "9 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-31"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-8",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Mom Picks",
+        "items": [
+          {
+            "id": "mom-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-0"
+              }
+            }
+          },
+          {
+            "id": "mom-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-1"
+              }
+            }
+          },
+          {
+            "id": "mom-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-2"
+              }
+            }
+          },
+          {
+            "id": "mom-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-3"
+              }
+            }
+          },
+          {
+            "id": "mom-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-4"
+              }
+            }
+          },
+          {
+            "id": "mom-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-5"
+              }
+            }
+          },
+          {
+            "id": "mom-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-6"
+              }
+            }
+          },
+          {
+            "id": "mom-7",
+            "name": "Color Pencils 24pc",
+            "price": 169,
+            "mrp": 234,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-7"
+              }
+            }
+          },
+          {
+            "id": "mom-8",
+            "name": "School Backpack",
+            "price": 189,
+            "mrp": 259,
+            "imageUrl": "https://images.pexels.com/photos/8617766/pexels-photo-8617766.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "mom-8"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-9",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Value Packs",
+        "products": [
+          {
+            "id": "prod-32",
+            "name": "Bath Toys 5pc",
+            "price": 349,
+            "mrp": 459,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "10 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-32"
+              }
+            }
+          },
+          {
+            "id": "prod-33",
+            "name": "Hooded Towel",
+            "price": 374,
+            "mrp": 489,
+            "imageUrl": "https://images.pexels.com/photos/8613086/pexels-photo-8613086.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "11 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-33"
+              }
+            }
+          },
+          {
+            "id": "prod-34",
+            "name": "Socks Pack 6",
+            "price": 399,
+            "mrp": 519,
+            "imageUrl": "https://images.pexels.com/photos/8613086/pexels-photo-8613086.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "12 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-34"
+              }
+            }
+          },
+          {
+            "id": "prod-35",
+            "name": "Hair Clips Set",
+            "price": 424,
+            "mrp": 549,
+            "imageUrl": "https://images.pexels.com/photos/8613086/pexels-photo-8613086.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "13 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-35"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-9",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Trending Now",
+        "items": [
+          {
+            "id": "trend-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "trend-0"
+              }
+            }
+          },
+          {
+            "id": "trend-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "trend-1"
+              }
+            }
+          },
+          {
+            "id": "trend-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "trend-2"
+              }
+            }
+          },
+          {
+            "id": "trend-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "trend-3"
+              }
+            }
+          },
+          {
+            "id": "trend-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "trend-4"
+              }
+            }
+          },
+          {
+            "id": "trend-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "trend-5"
+              }
+            }
+          },
+          {
+            "id": "trend-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "trend-6"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-10",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Last Minute Buys",
+        "products": [
+          {
+            "id": "prod-36",
+            "name": "Face Mask Kids",
+            "price": 449,
+            "mrp": 579,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "14 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-36"
+              }
+            }
+          },
+          {
+            "id": "prod-37",
+            "name": "Hand Sanitizer",
+            "price": 474,
+            "mrp": 609,
+            "imageUrl": "https://images.pexels.com/photos/264871/pexels-photo-264871.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "15 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-37"
+              }
+            }
+          },
+          {
+            "id": "prod-38",
+            "name": "Protein Bar",
+            "price": 499,
+            "mrp": 639,
+            "imageUrl": "https://images.pexels.com/photos/1005638/pexels-photo-1005638.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "16 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-38"
+              }
+            }
+          },
+          {
+            "id": "prod-39",
+            "name": "Granola Mix",
+            "price": 524,
+            "mrp": 669,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "17 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-39"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-10",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Flash Deals",
+        "items": [
+          {
+            "id": "flash-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-0"
+              }
+            }
+          },
+          {
+            "id": "flash-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-1"
+              }
+            }
+          },
+          {
+            "id": "flash-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-2"
+              }
+            }
+          },
+          {
+            "id": "flash-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-3"
+              }
+            }
+          },
+          {
+            "id": "flash-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-4"
+              }
+            }
+          },
+          {
+            "id": "flash-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-5"
+              }
+            }
+          },
+          {
+            "id": "flash-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-6"
+              }
+            }
+          },
+          {
+            "id": "flash-7",
+            "name": "Color Pencils 24pc",
+            "price": 169,
+            "mrp": 234,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "flash-7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "unknown-1",
+      "type": "NEW_COMPONENT_V2",
+      "data": {
+        "foo": "bar"
+      }
+    },
+    {
+      "id": "grid-11",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "More for Kids",
+        "products": [
+          {
+            "id": "prod-40",
+            "name": "Pencil Pouch",
+            "price": 49,
+            "mrp": 99,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "18 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-40"
+              }
+            }
+          },
+          {
+            "id": "prod-41",
+            "name": "Sticky Notes",
+            "price": 74,
+            "mrp": 129,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "19 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-41"
+              }
+            }
+          },
+          {
+            "id": "prod-42",
+            "name": "Highlighter Set",
+            "price": 99,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "20 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-42"
+              }
+            }
+          },
+          {
+            "id": "prod-43",
+            "name": "Scale 30cm",
+            "price": 124,
+            "mrp": 189,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "21 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-43"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-11",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Breakfast Club",
+        "items": [
+          {
+            "id": "breakfast-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "breakfast-0"
+              }
+            }
+          },
+          {
+            "id": "breakfast-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "breakfast-1"
+              }
+            }
+          },
+          {
+            "id": "breakfast-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "breakfast-2"
+              }
+            }
+          },
+          {
+            "id": "breakfast-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "breakfast-3"
+              }
+            }
+          },
+          {
+            "id": "breakfast-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "breakfast-4"
+              }
+            }
+          },
+          {
+            "id": "breakfast-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "breakfast-5"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-12",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Cleaning Supplies",
+        "products": [
+          {
+            "id": "prod-44",
+            "name": "Glue Stick 3pc",
+            "price": 149,
+            "mrp": 219,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "22 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-44"
+              }
+            }
+          },
+          {
+            "id": "prod-45",
+            "name": "Craft Paper",
+            "price": 174,
+            "mrp": 249,
+            "imageUrl": "https://images.pexels.com/photos/3568520/pexels-photo-3568520.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "8 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-45"
+              }
+            }
+          },
+          {
+            "id": "prod-46",
+            "name": "Paint Brush Set",
+            "price": 199,
+            "mrp": 279,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "9 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-46"
+              }
+            }
+          },
+          {
+            "id": "prod-47",
+            "name": "Clay Modelling",
+            "price": 224,
+            "mrp": 309,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "10 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-47"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-12",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Evening Snacks",
+        "items": [
+          {
+            "id": "evening-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "evening-0"
+              }
+            }
+          },
+          {
+            "id": "evening-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "evening-1"
+              }
+            }
+          },
+          {
+            "id": "evening-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "evening-2"
+              }
+            }
+          },
+          {
+            "id": "evening-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "evening-3"
+              }
+            }
+          },
+          {
+            "id": "evening-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "evening-4"
+              }
+            }
+          },
+          {
+            "id": "evening-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "evening-5"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-13",
+      "type": "PRODUCT_GRID_2X2",
+      "data": {
+        "title": "Baby Food",
+        "products": [
+          {
+            "id": "prod-48",
+            "name": "Flash Cards ABC",
+            "price": 249,
+            "mrp": 339,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "11 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-48"
+              }
+            }
+          },
+          {
+            "id": "prod-49",
+            "name": "Puzzle 48pc",
+            "price": 274,
+            "mrp": 369,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "12 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-49"
+              }
+            }
+          },
+          {
+            "id": "prod-50",
+            "name": "Board Game Junior",
+            "price": 299,
+            "mrp": 399,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "13 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-50"
+              }
+            }
+          },
+          {
+            "id": "prod-51",
+            "name": "Sticker Book",
+            "price": 324,
+            "mrp": 429,
+            "imageUrl": "https://images.pexels.com/photos/3661396/pexels-photo-3661396.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "eta": "14 min",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "prod-51"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-13",
+      "type": "DYNAMIC_COLLECTION",
+      "data": {
+        "title": "Monsoon Ready",
+        "items": [
+          {
+            "id": "monsoon-0",
+            "name": "Plush Teddy Bear",
+            "price": 29,
+            "mrp": 59,
+            "imageUrl": "https://images.pexels.com/photos/3875089/pexels-photo-3875089.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "monsoon-0"
+              }
+            }
+          },
+          {
+            "id": "monsoon-1",
+            "name": "Kids Toothbrush Set",
+            "price": 49,
+            "mrp": 84,
+            "imageUrl": "https://images.pexels.com/photos/787961/pexels-photo-787961.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "monsoon-1"
+              }
+            }
+          },
+          {
+            "id": "monsoon-2",
+            "name": "Sunscreen SPF 50",
+            "price": 69,
+            "mrp": 109,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "monsoon-2"
+              }
+            }
+          },
+          {
+            "id": "monsoon-3",
+            "name": "Story Book Bundle",
+            "price": 89,
+            "mrp": 134,
+            "imageUrl": "https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "monsoon-3"
+              }
+            }
+          },
+          {
+            "id": "monsoon-4",
+            "name": "Building Blocks 50pc",
+            "price": 109,
+            "mrp": 159,
+            "imageUrl": "https://images.pexels.com/photos/6616753/pexels-photo-6616753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "monsoon-4"
+              }
+            }
+          },
+          {
+            "id": "monsoon-5",
+            "name": "Wet Wipes 3-Pack",
+            "price": 129,
+            "mrp": 184,
+            "imageUrl": "https://images.pexels.com/photos/1961789/pexels-photo-1961789.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "monsoon-5"
+              }
+            }
+          },
+          {
+            "id": "monsoon-6",
+            "name": "Baby Shampoo",
+            "price": 149,
+            "mrp": 209,
+            "imageUrl": "https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+            "badge": "HOT",
+            "action": {
+              "type": "ADD_TO_CART",
+              "payload": {
+                "id": "monsoon-6"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "BANNER_HERO",
+      "data": {
+        "title": "corrupt"
+      }
+    }
+  ],
+  "meta": {}
+}
